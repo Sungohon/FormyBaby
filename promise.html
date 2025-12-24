@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I Promise You'll Like It</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        // Get all links
+        const links = document.querySelectorAll('a');
+        
+        links.forEach(link => {
+            link.addEventListener('click', function(e) {
+                // Check if it's an internal link (not external)
+                if (this.href && !this.href.includes('http://') && !this.href.includes('https://')) {
+                    e.preventDefault();
+                    const href = this.getAttribute('href');
+                    
+                    // Add exit animation
+                    document.body.classList.add('page-exit');
+                    
+                    // Navigate after animation completes
+                    setTimeout(() => {
+                        window.location.href = href;
+                    }, 500); // Match animation duration
+                }
+            });
+        });
+    });
+</script>
+<body>
+    <a href="index.html" class="back-btn">Back</a>
+    <section class="page promise-page">
+        <img src="C:\Users\sungohoon\Desktop\For my baby\mckena.png" alt="nigga">
+        <h2 class="promise-text">Uhuh,*breathes* wakay choice</h2>
+        <a href="gifts.html" class="btn">umke</a>
+    </section>
+</body>
+</html>

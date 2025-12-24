@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Captured Memories</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        // Get all links
+        const links = document.querySelectorAll('a');
+        
+        links.forEach(link => {
+            link.addEventListener('click', function(e) {
+                // Check if it's an internal link (not external)
+                if (this.href && !this.href.includes('http://') && !this.href.includes('https://')) {
+                    e.preventDefault();
+                    const href = this.getAttribute('href');
+                    
+                    // Add exit animation
+                    document.body.classList.add('page-exit');
+                    
+                    // Navigate after animation completes
+                    setTimeout(() => {
+                        window.location.href = href;
+                    }, 500); // Match animation duration
+                }
+            });
+        });
+    });
+</script>
+<body>
+    <a href="gifts.html" class="back-btn">Back</a>
+    <section class="page memories-page">
+        <div class="polaroid-grid">
+            <div class="polaroid">
+                <div class="polaroid-img">
+                    <img src="polaroid/15.jpg" alt="nigga1">
+                    <span class="polaroid-label">Click here</span>
+                </div>
+            </div>
+            <div class="polaroid">
+                <div class="polaroid-img">
+                    <img src="polaroid/7.jpg" alt="nigga2">
+                    <span class="polaroid-label">Click here</span>
+                </div>
+            </div>
+            <div class="polaroid">
+                <div class="polaroid-img">
+                    <img src="polaroid/6.jpg" alt="nigga3">
+                    <span class="polaroid-label">Click here</span>
+                </div>
+            </div>
+            <div class="polaroid">
+                <div class="polaroid-img">
+                    <img src="polaroid/9.jpg" alt="nigga4">
+                    <span class="polaroid-label">Click here</span>
+                </div>
+            </div>
+            <div class="polaroid">
+                <div class="polaroid-img">
+                    <img src="polaroid/23.jpg" alt="nigga5">
+                    <span class="polaroid-label">Click here</span>
+                </div>
+            </div>
+            <div class="polaroid">
+                <div class="polaroid-img">
+                    <img src="polaroid/17.jpg" alt="nigga6">
+                    <span class="polaroid-label">Click here</span>
+                </div>
+            </div>
+            <div class="polaroid">
+                <div class="polaroid-img">
+                    <img src="polaroid/16.jpg" alt="nigga7">
+                    <span class="polaroid-label">Click here</span>
+                </div>
+            </div>
+            <div class="polaroid">
+                <div class="polaroid-img">
+                    <img src="polaroid/8.jpg" alt="nigga8">
+                    <span class="polaroid-label">Click here</span>
+                </div>
+            </div>
+            <div class="polaroid">
+                <div class="polaroid-img">
+                    <img src="polaroid/13.jpg" alt="nigga9">
+                    <span class="polaroid-label">Click here</span>
+                </div>
+            </div>
+            <div class="polaroid">
+                <div class="polaroid-img">
+                    <img src="polaroid/4.jpg" alt="nigga10">
+                    <span class="polaroid-label">Click here</span>
+                </div>
+            </div>
+            <div class="polaroid">
+                <div class="polaroid-img">
+                    <img src="polaroid/5.jpg" alt="nigga11">
+                    <span class="polaroid-label">Click here</span>
+                </div>
+            </div>
+            <div class="polaroid">
+                <div class="polaroid-img">
+                    <img src="polaroid/10.jpg" alt="nigga12">
+                    <span class="polaroid-label">Click here</span>
+                </div>
+            </div>
+            <div class="polaroid">
+                <div class="polaroid-img">
+                    <img src="polaroid/19.jpg" alt="nigga13">
+                    <span class="polaroid-label">Click here</span>
+                </div>
+            </div>
+            <div class="polaroid">
+                <div class="polaroid-img">
+                    <img src="polaroid/25.jpg" alt="nigga14">
+                    <span class="polaroid-label">Click here</span>
+                </div>
+            </div>
+            <div class="polaroid">
+                <div class="polaroid-img">
+                    <img src="polaroid/24.jpg" alt="nigga15">
+                    <span class="polaroid-label">Click here</span>
+                </div>
+            </div>
+            <div class="polaroid">
+                <div class="polaroid-img">
+                    <img src="polaroid/26.jpg" alt="nigga16">
+                    <span class="polaroid-label">Click here</span>
+                </div>
+            </div>
+            <div class="polaroid">
+                <div class="polaroid-img">
+                    <img src="polaroid/31.jpg" alt="nigga17">
+                    <span class="polaroid-label">Click here</span>
+                </div>
+            </div>
+            <div class="polaroid">
+                <div class="polaroid-img">
+                    <img src="polaroid/29.jpg" alt="nigga18">
+                    <span class="polaroid-label">Click here</span>
+                </div>
+            </div>
+            <div class="polaroid">
+                <div class="polaroid-img">
+                    <img src="polaroid/27.jpg" alt="nigga19">
+                    <span class="polaroid-label">Click here</span>
+                </div>
+            </div>
+            <div class="polaroid">
+                <div class="polaroid-img">
+                    <img src="polaroid/34.jpg" alt="nigga20">
+                    <span class="polaroid-label">Click here</span>
+                </div>
+            </div>
+            <div class="polaroid">
+                <div class="polaroid-img">
+                    <img src="polaroid/36.jpg" alt="nigga21">
+                    <span class="polaroid-label">Click here</span>
+                </div>
+            </div>
+            <div class="polaroid">
+                <div class="polaroid-img">
+                    <img src="polaroid/33.jpg" alt="nigga22">
+                    <span class="polaroid-label">Click here</span>
+                </div>
+            </div>
+            <div class="polaroid">
+                <div class="polaroid-img">
+                    <img src="polaroid/28.jpg" alt="nigga23">
+                    <span class="polaroid-label">Click here</span>
+                </div>
+            </div>
+            <div class="polaroid">
+                <div class="polaroid-img">
+                    <img src="polaroid/35.jpg" alt="nigga24">
+                    <span class="polaroid-label">Click here</span>
+                </div>
+            </div>
+            <div class="polaroid">
+                <div class="polaroid-img">
+                    <img src="polaroid/38.jpg" alt="nigga25">
+                    <span class="polaroid-label">Click here</span>
+                </div>
+            </div>
+            <div class="polaroid">
+                <div class="polaroid-img">
+                    <img src="polaroid/41.jpg" alt="nigga26">
+                    <span class="polaroid-label">Click here</span>
+                </div>
+            </div>
+            <div class="polaroid">
+                <div class="polaroid-img">
+                    <img src="polaroid/37.jpg" alt="nigga27">
+                    <span class="polaroid-label">Click here</span>
+                </div>
+            </div>
+            <div class="polaroid">
+                <div class="polaroid-img">
+                    <img src="polaroid/43.jpg" alt="nigga28">
+                    <span class="polaroid-label">Click here</span>
+                </div>
+            </div>
+            <div class="polaroid">
+                <div class="polaroid-img">
+                    <img src="polaroid/39.jpg" alt="nigga29">
+                    <span class="polaroid-label">Click here</span>
+                </div>
+            </div>
+            <div class="polaroid">
+                <div class="polaroid-img">
+                    <img src="polaroid/40.jpg" alt="nigga30">
+                    <span class="polaroid-label">Click here</span>
+                </div>
+            </div>
+            <div class="polaroid">
+                <div class="polaroid-img">
+                    <img src="polaroid/44.jpg" alt="nigga31">
+                    <span class="polaroid-label">Click here</span>
+                </div>
+            </div>
+            <div class="polaroid">
+                <div class="polaroid-img">
+                    <img src="polaroid/46.jpg" alt="nigga32">
+                    <span class="polaroid-label">Click here</span>
+                </div>
+            </div>
+            <div class="polaroid">
+                <div class="polaroid-img">
+                    <img src="polaroid/45.jpg" alt="nigga33">
+                    <span class="polaroid-label">Click here</span>
+                </div>
+            </div>
+
+
+        <h2 class="memories-title">Oh, How far we've come!</h2>
+    </section>
+</body>
+</html>

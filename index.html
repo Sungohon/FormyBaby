@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virtual Gift 4 You</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        // Get all links
+        const links = document.querySelectorAll('a');
+        
+        links.forEach(link => {
+            link.addEventListener('click', function(e) {
+                // Check if it's an internal link (not external)
+                if (this.href && !this.href.includes('http://') && !this.href.includes('https://')) {
+                    e.preventDefault();
+                    const href = this.getAttribute('href');
+                    
+                    // Add exit animation
+                    document.body.classList.add('page-exit');
+                    
+                    // Navigate after animation completes
+                    setTimeout(() => {
+                        window.location.href = href;
+                    }, 500); // Match animation duration
+                }
+            });
+        });
+    });
+</script>
+<body>
+    <section class="page greeting-page">
+        <h1>Merry Christmas,<br><span class="love-text">Baby!</span></h1>
+        <p class="subtitle">Are you excited for your gift?</p>
+        <div class="button-group">
+            <a href="gifts.html" class="btn">YES!!!!!</a>
+            <a href="promise.html" class="btn">Uhuh, No?</a>
+        </div>
+    </section>
+</body>
+</html>

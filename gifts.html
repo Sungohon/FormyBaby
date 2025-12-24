@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>These Are For You!</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        // Get all links
+        const links = document.querySelectorAll('a');
+        
+        links.forEach(link => {
+            link.addEventListener('click', function(e) {
+                // Check if it's an internal link (not external)
+                if (this.href && !this.href.includes('http://') && !this.href.includes('https://')) {
+                    e.preventDefault();
+                    const href = this.getAttribute('href');
+                    
+                    // Add exit animation
+                    document.body.classList.add('page-exit');
+                    
+                    // Navigate after animation completes
+                    setTimeout(() => {
+                        window.location.href = href;
+                    }, 500); // Match animation duration
+                }
+            });
+        });
+    });
+</script>
+<body>
+    <a href="index.html" class="back-btn">Back</a>
+    <section class="page gifts-page">
+       <h2 class="gifts-title">THESE ARE <a href="fets.html" class="letter-link">F</a>OR YOU!</h2>
+        <p class="gifts-subtitle">I hope you like it, I love you!</p>
+        <div class="gifts-grid">
+            <a href="memories.html" class="gift-box">📷</a>
+            <a href="message.html" class="gift-box">💌</a>
+            <a href="flowers.html" class="gift-box">😊</a>
+        </div>
+    </section>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const links = document.querySelectorAll('a:not(.letter-link)');
+            
+            links.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const href = this.getAttribute('href');
+                    
+                    document.body.classList.add('page-exit');
+                    
+                    setTimeout(() => {
+                        window.location.href = href;
+                    }, 500);
+                });
+            });
+        });
+    </script>
+</body>
+</html>

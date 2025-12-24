@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Message For My Love</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        // Get all links
+        const links = document.querySelectorAll('a');
+        
+        links.forEach(link => {
+            link.addEventListener('click', function(e) {
+                // Check if it's an internal link (not external)
+                if (this.href && !this.href.includes('http://') && !this.href.includes('https://')) {
+                    e.preventDefault();
+                    const href = this.getAttribute('href');
+                    
+                    // Add exit animation
+                    document.body.classList.add('page-exit');
+                    
+                    // Navigate after animation completes
+                    setTimeout(() => {
+                        window.location.href = href;
+                    }, 500); // Match animation duration
+                }
+            });
+        });
+    });
+</script>
+<body>
+    <a href="gifts.html" class="back-btn">Back</a>
+    <section class="page message-page">
+        <div class="message-container">
+            <h3 class="message-title">Merry Christmas, my bebeee!</h3>
+            
+            <div class="message-content">
+                <p>Hey baby, we back to back this mont! For a long time I've been thinking about this type of gift na and I just decided a couple weeks earlier to go through with this idea even if
+                    it's not as good as yours but hopefully you'll still enjoy it! I've only ever given you posters or maybe if you considered the QR gift a mini website then it is. I was gonna gift you something else honestly but mah 
+                wallet cant handle it so I'm learning slowly to be creative again(?) HAHAHA</p>
+                
+                <p style="margin-top: 15px;"></p>Anyway baby, I want to express my gratitude to you for everything. From '23 February till now, I just want to say that its easy
+                to take this for granted but sometimes I just realize how so freakinn blessed I am to have you. There are times lang jud randomly when I realize that and thats one of the reasons
+                I probably say "I love you" in wrong situations or compliment you in a werid time but I just want to say it na since you've taught me to be more affectionate not just physically but 
+                a more verbal way of expressing affection.
+
+                <p style="margin-top: 15px;"></p><i>"Therefore, since we are receiving a kingdom that cannot be shaken, let us be thankful, and so worship God acceptably with reverence
+                and awe, for our God is a consuming fire."-Hebrews 12:28-29</i> That's today's bible jar pull! Its such a coincidence now that I'm talking about my gratitude to you for this
+                relationship. You may think at first na dili siya mo connect, but if you think about it in another perspective, the kingdom could also mean our kingdom, our love, our relationship.
+                and so I want to express my gratitude to our God as well. I'm literally living the verse as na amaze ko kani ako nakuha lol.
+
+                <p style="margin-top: 15px;"></p><i>Lastly, I want to wish you a merry christmas baby! building up to the events till now, I want to thank you again for being understanding
+                    towards me and my weirdness. Naa jud koy gamay usahay and I'm glad you work around it sometimes. I love you so so so so so so so so so so so so so so sooooooo much my baby.
+                    God knows how much I love youuu, mwamwmamwamwmamwamwma!!
+            </div>
+            
+            <div class="message-signature">
+                Sincerely yours,<br>
+                <strong>Vin</strong>
+            </div>
+        </div>
+
+       
+    </section>
+</body>
+</html>

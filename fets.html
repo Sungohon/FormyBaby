@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fets Luck</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <section class="page message-page">
+        <div class="message-container">
+            <h3 class="message-title">FETS LUCK</h3>
+            
+            <div class="message-content">
+                <p style="text-align: center; font-size: 1.2rem; margin-bottom: 20px;">
+                  
+                </p>
+                
+                <p>wowieeee gusto mo pala hmmm</p>
+                
+                <p style="margin-top: 15px;">whhen schedueL!</p>
+                
+                <p style="margin-top: 15px; text-align: center; font-weight: 600; color: #8b2e2e;">
+                    Fets luck woieewie💕
+                </p>
+            </div>
+            </div>
+        </div>
+        <a href="gifts.html" class="btn">BACK TO GIFTS</a>
+    </section>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const links = document.querySelectorAll('a');
+            
+            links.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const href = this.getAttribute('href');
+                    
+                    document.body.classList.add('page-exit');
+                    
+                    setTimeout(() => {
+                        window.location.href = href;
+                    }, 500);
+                });
+            });
+        });
+    </script>
+</body>
+</html>
